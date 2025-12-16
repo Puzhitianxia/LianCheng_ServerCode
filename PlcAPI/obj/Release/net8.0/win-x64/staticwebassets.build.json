@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "AnettD9Cd/dZXGFFvdkuZIaasFQanWe5TiqvZapz3FQ=",
+  "Source": "PlcAPI",
+  "BasePath": "_content/PlcAPI",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

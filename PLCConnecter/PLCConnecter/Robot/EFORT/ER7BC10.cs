@@ -1,0 +1,120 @@
+using System;
+using System.Text;
+using System.Threading.Tasks;
+using PLCConnecter.BasicFramework;
+using PLCConnecter.Core;
+using PLCConnecter.Core.IMessage;
+using PLCConnecter.Core.Net;
+using PLCConnecter.Reflection;
+using Newtonsoft.Json;
+
+namespace PLCConnecter.Robot.EFORT;
+
+public class ER7BC10 : NetworkDoubleBase, IRobotNet
+{
+	private SoftIncrementCount softIncrementCount;
+
+	public ER7BC10(string ipAddress, int port)
+	{
+		IpAddress = ipAddress;
+		Port = port;
+		base.ByteTransform = new RegularByteTransform();
+		softIncrementCount = new SoftIncrementCount(65535L, 0L);
+	}
+
+	protected override INetMessage GetNewNetMessage()
+	{
+		return new EFORTMessage();
+	}
+
+	public byte[] GetReadCommand()
+	{
+		byte[] array = new byte[38];
+		Encoding.ASCII.GetBytes("MessageHead").CopyTo(array, 0);
+		BitConverter.GetBytes((ushort)array.Length).CopyTo(array, 16);
+		BitConverter.GetBytes((ushort)1001).CopyTo(array, 18);
+		BitConverter.GetBytes((ushort)softIncrementCount.GetCurrentValue()).CopyTo(array, 20);
+		Encoding.ASCII.GetBytes("MessageTail").CopyTo(array, 22);
+		return array;
+	}
+
+	[PlcMqttApi(ApiTopic = "ReadRobotByte", Description = "Read the robot's original byte data information according to the address")]
+	public OperateResult<byte[]> Read(string address)
+	{
+		return ReadFromCoreServer(GetReadCommand());
+	}
+
+	[PlcMqttApi(ApiTopic = "ReadRobotString", Description = "Read the string data information of the robot based on the address")]
+	public OperateResult<string> ReadString(string address)
+	{
+		OperateResult<EfortData> operateResult = ReadEfortData();
+		if (!operateResult.IsSuccess)
+		{
+			return OperateResult.CreateFailedResult<string>(operateResult);
+		}
+		return OperateResult.CreateSuccessResult(JsonConvert.SerializeObject((object)operateResult.Content, (Formatting)1));
+	}
+
+	[PlcMqttApi(ApiTopic = "WriteRobotByte", Description = "This robot does not support this method operation, will always return failed, invalid operation")]
+	public OperateResult Write(string address, byte[] value)
+	{
+		return new OperateResult(StringResources.Language.NotSupportedFunction);
+	}
+
+	[PlcMqttApi(ApiTopic = "WriteRobotString", Description = "This robot does not support this method operation, will always return failed, invalid operation")]
+	public OperateResult Write(string address, string value)
+	{
+		return new OperateResult(StringResources.Language.NotSupportedFunction);
+	}
+
+	[PlcMqttApi(Description = "Read the details of the robot and return the resolved data type")]
+	public OperateResult<EfortData> ReadEfortData()
+	{
+		OperateResult<byte[]> operateResult = Read("");
+		if (!operateResult.IsSuccess)
+		{
+			return OperateResult.CreateFailedResult<EfortData>(operateResult);
+		}
+		return EfortData.PraseFrom(operateResult.Content);
+	}
+
+	public async Task<OperateResult<byte[]>> ReadAsync(string address)
+	{
+		return await ReadFromCoreServerAsync(GetReadCommand());
+	}
+
+	public async Task<OperateResult<string>> ReadStringAsync(string address)
+	{
+		OperateResult<EfortData> read = await ReadEfortDataAsync();
+		if (!read.IsSuccess)
+		{
+			return OperateResult.CreateFailedResult<string>(read);
+		}
+		return OperateResult.CreateSuccessResult(JsonConvert.SerializeObject((object)read.Content, (Formatting)1));
+	}
+
+	public async Task<OperateResult> WriteAsync(string address, byte[] value)
+	{
+		return new OperateResult(StringResources.Language.NotSupportedFunction);
+	}
+
+	public async Task<OperateResult> WriteAsync(string address, string value)
+	{
+		return new OperateResult(StringResources.Language.NotSupportedFunction);
+	}
+
+	public async Task<OperateResult<EfortData>> ReadEfortDataAsync()
+	{
+		OperateResult<byte[]> read = await ReadAsync("");
+		if (!read.IsSuccess)
+		{
+			return OperateResult.CreateFailedResult<EfortData>(read);
+		}
+		return EfortData.PraseFrom(read.Content);
+	}
+
+	public override string ToString()
+	{
+		return $"ER7BC10 Robot[{IpAddress}:{Port}]";
+	}
+}

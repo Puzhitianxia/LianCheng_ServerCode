@@ -1,0 +1,8 @@
+{
+  "Assembly": [
+    "PlcPoint"
+  ],
+  "PointPath":  "Points",
+  //"Url": "http://192.168.0.101:8093",
+  "Interval": 3000
+}

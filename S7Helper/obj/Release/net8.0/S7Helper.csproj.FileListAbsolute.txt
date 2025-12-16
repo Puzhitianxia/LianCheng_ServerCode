@@ -1,0 +1,12 @@
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\S7Helper\obj\Release\net8.0\S7Helper.csproj.AssemblyReference.cache
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\S7Helper\obj\Release\net8.0\S7Helper.GeneratedMSBuildEditorConfig.editorconfig
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\S7Helper\obj\Release\net8.0\S7Helper.AssemblyInfoInputs.cache
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\S7Helper\obj\Release\net8.0\S7Helper.AssemblyInfo.cs
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\S7Helper\obj\Release\net8.0\S7Helper.csproj.CoreCompileInputs.cache
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\S7Helper\bin\Release\net8.0\S7Helper.deps.json
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\S7Helper\bin\Release\net8.0\S7Helper.dll
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\S7Helper\bin\Release\net8.0\S7Helper.pdb
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\S7Helper\obj\Release\net8.0\S7Helper.dll
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\S7Helper\obj\Release\net8.0\refint\S7Helper.dll
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\S7Helper\obj\Release\net8.0\S7Helper.pdb
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\S7Helper\obj\Release\net8.0\ref\S7Helper.dll

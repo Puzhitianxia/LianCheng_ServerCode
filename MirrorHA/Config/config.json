@@ -1,0 +1,53 @@
+{
+  "Automation": true,
+  "Heartbeat": {
+    "Binding": "192.168.0.151:9001",
+    "Connection": "192.168.0.152:9001",
+    "Verify": [ "http://192.168.0.151:8091/Health" ],
+    "RemoteActived": "http://192.168.0.152:9009/Actived",
+    "RemoteStarted": "http://192.168.0.152:9009/Started",
+    "IsVerifyAddress": true
+  },
+  "Monitor": [
+    {
+      "Name": "Master",
+      "WorkingDirectory": "D:\\iis\\ServiceCenter\\ConsoleCenter\\",
+      "FileName": "ConsoleCenter.exe",
+      "Arguments": "urls=http://*:8091",
+      "Ethernet": "以太网",
+      "IP": "192.168.1.110",
+      "Mask": "255.255.255.0",
+      "WaitForResponse": "ConsoleCenter is running...",
+      "Command": [ "[POST]http://192.168.1.110:8091/ProductLine/Run/1,2,3" ],
+      "IsEnabled": true
+    }
+  ],
+  "DataBase": [
+    {
+      "Name": "MySql",
+      "ConnectionString": "server=192.168.0.151;user id=root;password=root;database=linton;charset=utf8;sslMode=None;pooling=true;minpoolsize=1;maxpoolsize=1024;ConnectionLifetime=30;DefaultCommandTimeout=600;",
+      "Type": "MySql",
+      "Service": "MySQL80",
+      "Ethernet": "以太网",
+      "IP": "192.168.1.110",
+      "Mask": "255.255.255.0",
+      "IsEnabled": true
+    }
+  ],
+  "FileWatcher": [
+    {
+      "Path": "\\\\192.168.0.110\\iis\\ServiceCenter\\ConsoleCenter",
+      "Filter": "*",
+      "ExcludeFilter": "",
+      "ScanExcludeFilter": "*.log.*",
+      "IncludeSubdirectories": true,
+      "Mirror": "\\\\192.168.0.110\\iis\\ServiceCenter\\ConsoleCenter_Slaver"
+    },
+    {
+      "Path": "\\\\192.168.0.110\\iis\\ServiceCenter\\FileWatcherFiles1",
+      "Filter": "1.txt",
+      "Mirror": "\\\\192.168.0.110\\iis\\ServiceCenter\\FileWatcherFiles2\\2.txt",
+      "Type": "File"
+    }
+  ]
+}

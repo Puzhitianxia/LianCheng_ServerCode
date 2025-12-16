@@ -1,0 +1,18 @@
+[
+    {
+        "UserDefinedName": "VirtualCamera1",
+        "ImagePath": "VirtualImage",
+        "Property":
+        {
+            "AcquisitionFrameRate": 1,
+            "TriggerMode": 0,
+            "TriggerSource": 7,
+            "TriggerDelay": 0,
+            "TriggerAutoTime": 1000,
+            "Width": 3702,
+            "Height": 2048,
+            "ReverseX": false,
+            "ReverseY": false
+        }
+    }
+]

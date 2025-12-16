@@ -1,0 +1,15 @@
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\OmronHelper\bin\Release\net8.0\OmronHelper.deps.json
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\OmronHelper\bin\Release\net8.0\OmronHelper.dll
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\OmronHelper\bin\Release\net8.0\OmronHelper.pdb
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\OmronHelper\bin\Release\net8.0\PLCConnecter.dll
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\OmronHelper\bin\Release\net8.0\PLCConnecter.pdb
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\OmronHelper\obj\Release\net8.0\OmronHelper.csproj.AssemblyReference.cache
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\OmronHelper\obj\Release\net8.0\OmronHelper.GeneratedMSBuildEditorConfig.editorconfig
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\OmronHelper\obj\Release\net8.0\OmronHelper.AssemblyInfoInputs.cache
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\OmronHelper\obj\Release\net8.0\OmronHelper.AssemblyInfo.cs
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\OmronHelper\obj\Release\net8.0\OmronHelper.csproj.CoreCompileInputs.cache
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\OmronHelper\obj\Release\net8.0\OmronHel.1CBD4D9A.Up2Date
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\OmronHelper\obj\Release\net8.0\OmronHelper.dll
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\OmronHelper\obj\Release\net8.0\refint\OmronHelper.dll
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\OmronHelper\obj\Release\net8.0\OmronHelper.pdb
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\OmronHelper\obj\Release\net8.0\ref\OmronHelper.dll

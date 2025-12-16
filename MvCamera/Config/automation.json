@@ -1,0 +1,16 @@
+[
+    {
+        "ModelName": "MV-CA060-11GM",
+        "SerialNumber": "00K40107164",
+        //"IpAddress": "169.254.204.0",
+        "Settings": [
+            "AcquisitionFrameRateEnable:true",
+            //"AcquisitionFrameRate:7",
+            "ExposureAuto:2",
+            "GainAuto:2",
+            "AcquisitionMode:2",
+            "StartGrabbing"
+        ],
+        "Enabled": true
+    }
+]

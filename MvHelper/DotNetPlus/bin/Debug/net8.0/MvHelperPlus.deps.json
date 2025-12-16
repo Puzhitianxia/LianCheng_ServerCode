@@ -1,0 +1,82 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "MvHelperPlus/1.0.0": {
+        "dependencies": {
+          "SharpAvi": "3.0.1",
+          "System.Drawing.Common": "8.0.19",
+          "MvCameraControl.Net": "3.4.0.1"
+        },
+        "runtime": {
+          "MvHelperPlus.dll": {}
+        }
+      },
+      "Microsoft.Win32.SystemEvents/8.0.0": {},
+      "SharpAvi/3.0.1": {
+        "runtime": {
+          "lib/net5.0/SharpAvi.dll": {
+            "assemblyVersion": "3.0.1.0",
+            "fileVersion": "3.0.1.0"
+          }
+        }
+      },
+      "System.Drawing.Common/8.0.19": {
+        "dependencies": {
+          "Microsoft.Win32.SystemEvents": "8.0.0"
+        },
+        "runtime": {
+          "lib/net8.0/System.Drawing.Common.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.1925.36703"
+          }
+        }
+      },
+      "MvCameraControl.Net/3.4.0.1": {
+        "runtime": {
+          "MvCameraControl.Net.dll": {
+            "assemblyVersion": "3.4.0.1",
+            "fileVersion": "3.4.0.1"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "MvHelperPlus/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Microsoft.Win32.SystemEvents/8.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-9opKRyOKMCi2xJ7Bj7kxtZ1r9vbzosMvRrdEhVhDz8j8MoBGgB+WmC94yH839NPH+BclAjtQ/pyagvi/8gDLkw==",
+      "path": "microsoft.win32.systemevents/8.0.0",
+      "hashPath": "microsoft.win32.systemevents.8.0.0.nupkg.sha512"
+    },
+    "SharpAvi/3.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-5JZVlAlrY8cirElTpMHdUjTI5xNeaGY8bhS3e9o9zQZsqgeFON+wVmRDiFqJSZDM2ympv7hpXtVywHyzBvaK8w==",
+      "path": "sharpavi/3.0.1",
+      "hashPath": "sharpavi.3.0.1.nupkg.sha512"
+    },
+    "System.Drawing.Common/8.0.19": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-UWMINQeKPH2+t/4oNySDVPf7URFMYCRdkAG1s+2nLyHauu4GiyIoBjSHxN3aNULCNmyHB+ByU1TQ1jtMi7G6wQ==",
+      "path": "system.drawing.common/8.0.19",
+      "hashPath": "system.drawing.common.8.0.19.nupkg.sha512"
+    },
+    "MvCameraControl.Net/3.4.0.1": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

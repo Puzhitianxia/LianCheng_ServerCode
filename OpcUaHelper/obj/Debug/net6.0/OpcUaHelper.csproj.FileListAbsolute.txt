@@ -1,0 +1,12 @@
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\OpcUaHelper\bin\Debug\net6.0\OpcUaHelper.deps.json
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\OpcUaHelper\bin\Debug\net6.0\OpcUaHelper.dll
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\OpcUaHelper\bin\Debug\net6.0\OpcUaHelper.pdb
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\OpcUaHelper\obj\Debug\net6.0\OpcUaHelper.csproj.AssemblyReference.cache
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\OpcUaHelper\obj\Debug\net6.0\OpcUaHelper.GeneratedMSBuildEditorConfig.editorconfig
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\OpcUaHelper\obj\Debug\net6.0\OpcUaHelper.AssemblyInfoInputs.cache
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\OpcUaHelper\obj\Debug\net6.0\OpcUaHelper.AssemblyInfo.cs
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\OpcUaHelper\obj\Debug\net6.0\OpcUaHelper.csproj.CoreCompileInputs.cache
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\OpcUaHelper\obj\Debug\net6.0\OpcUaHelper.dll
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\OpcUaHelper\obj\Debug\net6.0\refint\OpcUaHelper.dll
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\OpcUaHelper\obj\Debug\net6.0\OpcUaHelper.pdb
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\OpcUaHelper\obj\Debug\net6.0\ref\OpcUaHelper.dll

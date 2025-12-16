@@ -1,0 +1,7 @@
+{
+  "Assembly": [
+    "PlcPoint"
+  ],
+  "Url": "http://192.168.0.151:8093/plc",
+  "Interval": 3000
+}

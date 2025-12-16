@@ -1,0 +1,16 @@
+[
+  {
+    "Terminal": "PLC",
+    "Name": "Melsec设备",
+    "Ip": "127.0.0.1",
+    "Port": 6000,
+    "DBBlock": [
+      {"DB":10,"Area":"D","Type":"DemoMelsec","Name":"DemoMelsec"},
+      {"DB":10,"Area":"D","Type":"DemoMelsec2","Name":"DemoMelsec2"},
+      {"DB":10,"Area":"D","Type":"DemoMelsec.json","Name":"DemoMelsec.json"},
+      {"DB":10,"Area":"M","Type":"DemoMelsecM","Name":"DemoMelsecM"},
+      {"DB":10,"Area":"M","Type":"DemoMelsecM2","Name":"DemoMelsecM2"},
+      {"DB":10,"Area":"M","Type":"DemoMelsecM.json","Name":"DemoMelsecM.json"}
+    ]
+  }
+]

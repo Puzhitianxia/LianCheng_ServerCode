@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "2D188DYootM=",
+  "success": true,
+  "projectFilePath": "D:\\works\\双良\\servicecenternew\\03.开发\\ServiceCenter\\PlcControler\\PlcController.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Administrator\\.nuget\\packages\\microsoft.net.illink.tasks\\8.0.11\\microsoft.net.illink.tasks.8.0.11.nupkg.sha512",
+    "C:\\Users\\Administrator\\.nuget\\packages\\newtonsoft.json\\13.0.3\\newtonsoft.json.13.0.3.nupkg.sha512",
+    "C:\\Users\\Administrator\\.nuget\\packages\\s7netplus\\0.20.0\\s7netplus.0.20.0.nupkg.sha512"
+  ],
+  "logs": []
+}

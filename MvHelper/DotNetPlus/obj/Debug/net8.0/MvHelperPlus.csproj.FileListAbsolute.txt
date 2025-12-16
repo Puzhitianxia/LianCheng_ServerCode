@@ -1,0 +1,14 @@
+E:\zjp\代码\ServiceCenter\MvHelper\DotNetPlus\bin\Debug\net8.0\MvHelperPlus.deps.json
+E:\zjp\代码\ServiceCenter\MvHelper\DotNetPlus\bin\Debug\net8.0\MvHelperPlus.dll
+E:\zjp\代码\ServiceCenter\MvHelper\DotNetPlus\bin\Debug\net8.0\MvHelperPlus.pdb
+E:\zjp\代码\ServiceCenter\MvHelper\DotNetPlus\bin\Debug\net8.0\MvCameraControl.Net.dll
+E:\zjp\代码\ServiceCenter\MvHelper\DotNetPlus\obj\Debug\net8.0\MvHelperPlus.csproj.AssemblyReference.cache
+E:\zjp\代码\ServiceCenter\MvHelper\DotNetPlus\obj\Debug\net8.0\MvHelperPlus.GeneratedMSBuildEditorConfig.editorconfig
+E:\zjp\代码\ServiceCenter\MvHelper\DotNetPlus\obj\Debug\net8.0\MvHelperPlus.AssemblyInfoInputs.cache
+E:\zjp\代码\ServiceCenter\MvHelper\DotNetPlus\obj\Debug\net8.0\MvHelperPlus.AssemblyInfo.cs
+E:\zjp\代码\ServiceCenter\MvHelper\DotNetPlus\obj\Debug\net8.0\MvHelperPlus.csproj.CoreCompileInputs.cache
+E:\zjp\代码\ServiceCenter\MvHelper\DotNetPlus\obj\Debug\net8.0\MvHelper.4AE578FC.Up2Date
+E:\zjp\代码\ServiceCenter\MvHelper\DotNetPlus\obj\Debug\net8.0\MvHelperPlus.dll
+E:\zjp\代码\ServiceCenter\MvHelper\DotNetPlus\obj\Debug\net8.0\refint\MvHelperPlus.dll
+E:\zjp\代码\ServiceCenter\MvHelper\DotNetPlus\obj\Debug\net8.0\MvHelperPlus.pdb
+E:\zjp\代码\ServiceCenter\MvHelper\DotNetPlus\obj\Debug\net8.0\ref\MvHelperPlus.dll

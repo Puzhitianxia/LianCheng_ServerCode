@@ -1,0 +1,25 @@
+[
+  {
+    "Terminal": "PLC",
+    "Name": "PLC设备",
+    "Ip": "192.168.0.1",
+    "Port": 102,
+    "DBBlock": [
+      {
+        "DB": 1000,
+        "Type": "Demo",
+        "Name": "Demo"
+      },
+      {
+        "DB": 2000,
+        "Type": "Demo2",
+        "Name": "Demo2"
+      },
+      {
+        "DB": 3000,
+        "Type": "Demo.json",
+        "Name": "Demo.json"
+      }
+    ]
+  }
+]

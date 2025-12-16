@@ -1,0 +1,9 @@
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\PlcControler\bin\Release\net8.0-windows7.0\publish\win-x86\PlcController.pdb
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\PlcControler\bin\Release\net8.0-windows7.0\publish\win-x86\Config\config.json
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\PlcControler\bin\Release\net8.0-windows7.0\publish\win-x86\Config\omron.json
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\PlcControler\bin\Release\net8.0-windows7.0\publish\win-x86\Config\terminal.json
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\PlcControler\bin\Release\net8.0-windows7.0\publish\win-x86\OmronHelper.pdb
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\PlcControler\bin\Release\net8.0-windows7.0\publish\win-x86\PLCConnecter.pdb
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\PlcControler\bin\Release\net8.0-windows7.0\publish\win-x86\S7Helper.pdb
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\PlcControler\bin\Release\net8.0-windows7.0\publish\win-x86\OpcUaHelper.pdb
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\PlcControler\bin\Release\net8.0-windows7.0\publish\win-x86\PlcController.exe

@@ -1,0 +1,98 @@
+{
+    "Property": {
+        "SplitterBase": { "Alias": "基本属性", "Controller": "Splitter" },
+        "AcquisitionFrameRateEnable": { "Name": "AcquisitionFrameRateEnable", "Alias": "使能采集帧率控制" },
+        "AcquisitionFrameRate": { "Name": "AcquisitionFrameRate", "Alias": "采集帧率 (fps)", "Note": "范围: 0.4 ～ 100000.0" },
+        "ResultingFrameRate": { "Name": "ResultingFrameRate", "Alias": "实际帧速率 (Fps)", "IsReadonly": true, "Note": "范围: 范围: 0.0 ～ 429496.718750" },
+        "ExposureAuto": { "Name": "ExposureAuto", "Alias": "自动曝光", "Controller": "ComboBox" },
+        "ExposureTime": { "Name": "ExposureTime", "Alias": "曝光时间 (us)", "Note": "范围: 27.0 ~ 2499840.0" },
+        "Gain": { "Name": "Gain", "Alias": "增益 (dB)", "Note": "范围: 0.0 ~ 19.9963" },
+        "GainAuto": { "Name": "GainAuto", "Alias": "自动增益", "Controller": "ComboBox" },        
+        "Gamma": { "Name": "Gamma", "Alias": "伽马校正", "Note": "范围: 0.0 ～ 4.0" },
+        "GammaEnable": { "Name": "GammaEnable", "Alias": "伽马校正使能" },
+        "GammaSelector": { "Name": "GammaSelector", "Alias": "伽马校正选择器", "Controller": "ComboBox" },
+        "SharpnessEnable": { "Name": "SharpnessEnable", "Alias": "锐度使能" },
+        "Sharpness": { "Name": "Sharpness", "Alias": "锐度", "Note": "范围: 0 ～ 100" },
+        "Brightness": { "Name": "Brightness", "Alias": "亮度", "Note": "范围: 0 ～ 255" },
+        "BlackLevel": { "Name": "BlackLevel", "Alias": "黑电平调节", "Note": "范围: 0 ～ 255" },
+        "BlackLevelEnable": { "Name": "BlackLevelEnable", "Alias": "黑电平调节使能亮度" },
+        "SplitterTransportLayerControl": { "Alias": "传输层控制", "Controller": "Splitter" },
+        "GevSCPSPacketSize": { "Name": "GevSCPSPacketSize", "Alias": "网络包大小 (B)", "Note": "范围: 220 ～ 9156" },
+        "GevSCPD": { "Name": "GevSCPD", "Alias": "发包延时", "Note": "范围: 0 ～ 1000000" },
+        "SplitterAcquisitionControl": { "Alias": "采集控制", "Controller": "Splitter" },
+        "TriggerMode": { "Name": "TriggerMode", "Alias": "触发模式", "Controller": "ComboBox" },
+        "TriggerSelector": { "Name": "TriggerSelector", "Alias": "触发选择器", "Controller": "ComboBox" },
+        "TriggerSource": { "Name": "TriggerSource", "Alias": "触发源", "Controller": "ComboBox" },
+        "TriggerActivation": { "Name": "TriggerActivation", "Alias": "触发极性", "Controller": "ComboBox" },
+        "TriggerDelay": { "Name": "TriggerDelay", "Alias": "触发延迟 (us)", "Note": "范围: 0.0 ～ 16000000.0" },
+        "TriggerAutoTime": { "Alias": "自动触发时间 (ms)", "Note": "范围: 1 ～ 1000000000" },
+        "TriggerSoftware": { "Name": "TriggerSoftware", "Alias": "软触发", "Controller": "Button"},
+        "TriggerAutoEnable": { "Alias": "自动触发使能", "Controller": "CheckBox" },
+        "RegionSelector": { "Name": "RegionSelector", "Alias": "区域选择器", "Controller": "ComboBox" },
+        "PixelFormat": { "Name": "PixelFormat", "Alias": "图像像素格式", "Controller": "ComboBox" },
+        "OffsetX": { "Name": "OffsetX", "Alias": "水平偏移" },
+        "OffsetY": { "Name": "OffsetY", "Alias": "垂直偏移" },
+        "WidthMax": { "Name": "WidthMax", "Alias": "最大宽度" },
+        "HeightMax": { "Name": "HeightMax", "Alias": "最大高度" },
+        "Width": { "Name": "Width", "Alias": "宽度", "Note": "最小值: 376; 最大值: max; 步进值: 4" },
+        "Height": { "Name": "Height", "Alias": "高度", "Note": "最小值: 320; 最大值: max; 步进值: 2" },
+        "ReverseX": { "Name": "ReverseX", "Alias": "是否需要水平翻转" },
+        "ReverseY": { "Name": "ReverseY", "Alias": "是否需要竖直翻转" },
+        "ResetMaxRegion": { "Name": "", "Alias": "恢复至最大画幅", "Controller": "Button"},
+        "DeviceMaxThroughput": { "Name": "DeviceMaxThroughput", "Alias": "设备最大吞吐量", "IsVisible": false }
+    },
+    "Layout": [
+        { 
+            "Name": "常用属性",
+            "Property": [
+                "SplitterBase",                 /* 基本属性 */
+                "AcquisitionFrameRateEnable",   /* 使能采集帧率控制 */
+                "AcquisitionFrameRate",         /* 采集帧率(fps) */
+                "ResultingFrameRate",           /* 实际帧速率(Fps) */
+                "ExposureAuto",                 /* 自动曝光 */
+                "ExposureTime",                 /* 曝光时间(us) */
+                "GainAuto",                     /* 自动增益 */
+                "Gain",                         /* 增益(dB) */
+                "GammaEnable",                  /* 伽马校正使能 */
+                "GammaSelector",                /* 伽马校正选择器 */
+                "Gamma",                        /* 伽马校正 */
+                "SharpnessEnable",              /* 锐度使能 */
+                "Sharpness",                    /* 锐度 */
+                "Brightness",                   /* 亮度 */
+                "BlackLevel",                   /* 黑电平调节 */
+                "BlackLevelEnable",             /* 黑电平调节使能亮度 */
+                "SplitterTransportLayerControl",/* 传输层控制 */
+                "GevSCPSPacketSize",            /* 网络包大小(B) */
+                "GevSCPD"                       /* 发包延时 */
+            ]
+        },
+        {
+            "Name": "触发",
+            "Property": [
+                "SplitterAcquisitionControl",   /* 采集控制 */
+                "TriggerSelector",              /* 触发选择器 */
+                "TriggerMode",                  /* 触发模式 */
+                "TriggerSource",                /* 触发源 */
+                "TriggerActivation",            /* 触发极性 */
+                "TriggerDelay",                 /* 触发延迟(us) */
+                "TriggerAutoTime",              /* 自动触发时间(ms) */
+                "TriggerAutoEnable",            /* 自动触发使能 */
+                "TriggerSoftware"               /* 软触发 */
+            ]
+        },
+        {
+            "Name": "图像处理",
+            "Property": [
+                "RegionSelector",               /* 区域选择器 */
+                "PixelFormat",                  /* 图像像素格式 */
+                "OffsetX",                      /* 水平偏移 */
+                "OffsetY",                      /* 垂直偏移 */
+                "Width",                        /* 宽度 */
+                "Height",                       /* 高度 */
+                "ReverseX",                     /* 是否需要水平翻转 */
+                "ReverseY",                     /* 是否需要竖直翻转 */
+                "ResetMaxRegion"                /* 恢复至最大画幅 */
+            ]
+        }
+    ]
+}

@@ -1,0 +1,2 @@
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\PlcControler\bin\Release\net8.0-windows7.0\publish\win-x64\PlcController.pdb
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\PlcControler\bin\Release\net8.0-windows7.0\publish\win-x64\PlcController.exe

@@ -1,0 +1,71 @@
+﻿[15:37:34.608] [14] TRACE PlcAPI.Controllers.PlcController - Read 开始
+[15:37:34.625] [14] TRACE PlcAPI.Controllers.PlcController - Param: ?isRecord=True&isCompress=True Body: [{"Terminal":"PLC","Ip":"192.168.0.1","Port":102,"Db":101,"Module":"WeldingMachinePlcData"}]
+[15:37:35.677] [14] ERROR PlcAPI.Controllers.PlcController - terminal: PLC db: 101: S7.Net.PlcException: Plc is not connected
+ ---> S7.Net.PlcException: Plc is not connected
+   at S7.Net.Plc.GetStreamIfAvailable()
+   at S7.Net.Plc.RequestTsduAsync(Byte[] requestData, Int32 offset, Int32 length, CancellationToken cancellationToken)
+   at S7.Net.Plc.RequestTsdu(Byte[] requestData, Int32 offset, Int32 length)
+   at S7.Net.Plc.RequestTsdu(Byte[] requestData)
+   at S7.Net.Plc.ReadBytesWithSingleRequest(DataType dataType, Int32 db, Int32 startByteAdr, Span`1 buffer)
+   --- End of inner exception stack trace ---
+   at S7.Net.Plc.ReadBytesWithSingleRequest(DataType dataType, Int32 db, Int32 startByteAdr, Span`1 buffer)
+   at S7.Net.Plc.ReadBytes(Span`1 buffer, DataType dataType, Int32 db, Int32 startByteAdr)
+   at S7.Net.Plc.ReadBytes(DataType dataType, Int32 db, Int32 startByteAdr, Int32 count)
+   at S7Helper.PLC.Read(String terminal, String ip, Int32 port, Int32 db, Int32 startByteAdr, Int32 size) in D:\works\双良\servicecenternew\03.开发\ServiceCenter\S7Helper\PLC.cs:line 372
+   at PlcAPI.Unities.Read(PlcBody body) in D:\works\双良\servicecenternew\03.开发\ServiceCenter\PlcAPI\Common\Unities.cs:line 384
+[15:37:35.677] [14] ERROR PlcAPI.Controllers.PlcController - S7.Net.PlcException: Plc is not connected
+ ---> S7.Net.PlcException: Plc is not connected
+   at S7.Net.Plc.GetStreamIfAvailable()
+   at S7.Net.Plc.RequestTsduAsync(Byte[] requestData, Int32 offset, Int32 length, CancellationToken cancellationToken)
+   at S7.Net.Plc.RequestTsdu(Byte[] requestData, Int32 offset, Int32 length)
+   at S7.Net.Plc.RequestTsdu(Byte[] requestData)
+   at S7.Net.Plc.ReadBytesWithSingleRequest(DataType dataType, Int32 db, Int32 startByteAdr, Span`1 buffer)
+   --- End of inner exception stack trace ---
+   at S7.Net.Plc.ReadBytesWithSingleRequest(DataType dataType, Int32 db, Int32 startByteAdr, Span`1 buffer)
+   at S7.Net.Plc.ReadBytes(Span`1 buffer, DataType dataType, Int32 db, Int32 startByteAdr)
+   at S7.Net.Plc.ReadBytes(DataType dataType, Int32 db, Int32 startByteAdr, Int32 count)
+   at S7Helper.PLC.Read(String terminal, String ip, Int32 port, Int32 db, Int32 startByteAdr, Int32 size) in D:\works\双良\servicecenternew\03.开发\ServiceCenter\S7Helper\PLC.cs:line 372
+   at PlcAPI.Unities.Read(PlcBody body) in D:\works\双良\servicecenternew\03.开发\ServiceCenter\PlcAPI\Common\Unities.cs:line 384
+   at PlcAPI.Unities.Read(List`1 body, Boolean isParallel, Boolean isLog) in D:\works\双良\servicecenternew\03.开发\ServiceCenter\PlcAPI\Common\Unities.cs:line 339
+   at PlcAPI.Controllers.PlcController.Read(PlcBody[] body, Boolean isRecord, Boolean isCompress, Int32 display) in D:\works\双良\servicecenternew\03.开发\ServiceCenter\PlcAPI\Controllers\PlcController.cs:line 235
+[15:37:35.678] [14] TRACE PlcAPI.Controllers.PlcController - Read 结束
+[15:37:45.760] [14] TRACE PlcAPI.Controllers.PlcController - Read 开始
+[15:37:45.761] [14] TRACE PlcAPI.Controllers.PlcController - Param: ?isRecord=True&isCompress=True Body: [{"Terminal":"PLC","Ip":"192.168.0.1","Port":102,"Db":1000,"Module":"Demo"}]
+[15:37:46.277] [14] ERROR PlcAPI.Controllers.PlcController - terminal: PLC db: 1000: S7.Net.PlcException: Plc is not connected
+ ---> S7.Net.PlcException: Plc is not connected
+   at S7.Net.Plc.GetStreamIfAvailable()
+   at S7.Net.Plc.RequestTsduAsync(Byte[] requestData, Int32 offset, Int32 length, CancellationToken cancellationToken)
+   at S7.Net.Plc.RequestTsdu(Byte[] requestData, Int32 offset, Int32 length)
+   at S7.Net.Plc.RequestTsdu(Byte[] requestData)
+   at S7.Net.Plc.ReadBytesWithSingleRequest(DataType dataType, Int32 db, Int32 startByteAdr, Span`1 buffer)
+   --- End of inner exception stack trace ---
+   at S7.Net.Plc.ReadBytesWithSingleRequest(DataType dataType, Int32 db, Int32 startByteAdr, Span`1 buffer)
+   at S7.Net.Plc.ReadBytes(Span`1 buffer, DataType dataType, Int32 db, Int32 startByteAdr)
+   at S7.Net.Plc.ReadBytes(DataType dataType, Int32 db, Int32 startByteAdr, Int32 count)
+   at S7Helper.PLC.Read(String terminal, String ip, Int32 port, Int32 db, Int32 startByteAdr, Int32 size) in D:\works\双良\servicecenternew\03.开发\ServiceCenter\S7Helper\PLC.cs:line 372
+   at PlcAPI.Unities.Read(PlcBody body) in D:\works\双良\servicecenternew\03.开发\ServiceCenter\PlcAPI\Common\Unities.cs:line 384
+[15:37:46.278] [14] ERROR PlcAPI.Controllers.PlcController - S7.Net.PlcException: Plc is not connected
+ ---> S7.Net.PlcException: Plc is not connected
+   at S7.Net.Plc.GetStreamIfAvailable()
+   at S7.Net.Plc.RequestTsduAsync(Byte[] requestData, Int32 offset, Int32 length, CancellationToken cancellationToken)
+   at S7.Net.Plc.RequestTsdu(Byte[] requestData, Int32 offset, Int32 length)
+   at S7.Net.Plc.RequestTsdu(Byte[] requestData)
+   at S7.Net.Plc.ReadBytesWithSingleRequest(DataType dataType, Int32 db, Int32 startByteAdr, Span`1 buffer)
+   --- End of inner exception stack trace ---
+   at S7.Net.Plc.ReadBytesWithSingleRequest(DataType dataType, Int32 db, Int32 startByteAdr, Span`1 buffer)
+   at S7.Net.Plc.ReadBytes(Span`1 buffer, DataType dataType, Int32 db, Int32 startByteAdr)
+   at S7.Net.Plc.ReadBytes(DataType dataType, Int32 db, Int32 startByteAdr, Int32 count)
+   at S7Helper.PLC.Read(String terminal, String ip, Int32 port, Int32 db, Int32 startByteAdr, Int32 size) in D:\works\双良\servicecenternew\03.开发\ServiceCenter\S7Helper\PLC.cs:line 372
+   at PlcAPI.Unities.Read(PlcBody body) in D:\works\双良\servicecenternew\03.开发\ServiceCenter\PlcAPI\Common\Unities.cs:line 384
+   at PlcAPI.Unities.Read(List`1 body, Boolean isParallel, Boolean isLog) in D:\works\双良\servicecenternew\03.开发\ServiceCenter\PlcAPI\Common\Unities.cs:line 339
+   at PlcAPI.Controllers.PlcController.Read(PlcBody[] body, Boolean isRecord, Boolean isCompress, Int32 display) in D:\works\双良\servicecenternew\03.开发\ServiceCenter\PlcAPI\Controllers\PlcController.cs:line 235
+[15:37:46.278] [14] TRACE PlcAPI.Controllers.PlcController - Read 结束
+[15:42:14.051] [8] TRACE PlcAPI.Controllers.PlcController - Read 开始
+[15:42:14.061] [8] TRACE PlcAPI.Controllers.PlcController - Param: ?isRecord=True&isCompress=True Body: [{"Terminal":"PLC","Ip":"192.168.0.1","Port":102,"Db":1000,"Module":"Demo"}]
+[15:42:14.084] [8] TRACE PlcAPI.Controllers.PlcController - Read 结束
+[15:42:18.240] [8] TRACE PlcAPI.Controllers.PlcController - Read 开始
+[15:42:18.240] [8] TRACE PlcAPI.Controllers.PlcController - Param: ?isRecord=True&isCompress=True Body: [{"Terminal":"PLC","Ip":"192.168.0.1","Port":102,"Db":3000,"Module":"Demo2"}]
+[15:42:18.245] [8] TRACE PlcAPI.Controllers.PlcController - Read 结束
+[15:42:20.982] [12] TRACE PlcAPI.Controllers.PlcController - Read 开始
+[15:42:20.983] [12] TRACE PlcAPI.Controllers.PlcController - Param: ?isRecord=True&isCompress=True Body: [{"Terminal":"PLC","Ip":"192.168.0.1","Port":102,"Db":101,"Module":"WeldingMachinePlcData"}]
+[15:42:20.983] [12] TRACE PlcAPI.Controllers.PlcController - Read 结束

@@ -1,0 +1,830 @@
+[
+  {
+    "Id": 1,
+    "Name": "毛棒库",
+    "Area": "A区",
+    "IP": "127.0.0.1",
+    "Port": 8092,
+    "Directory": "Demo",
+    "Assembly": [
+      "PlcPoint",
+      "Library.Linton.DaLian"
+    ],
+    "WorkUnits": [
+      {
+        "WorkUnit": "TestWorkUnit1",
+        "Name": "单元1",
+        "Reference": "TestWorkUnit1",
+        "IsEnabled": true,
+        "WorkUnitSettings": [
+          {
+            "Key": "MonitTag",
+            "Name": "监视",
+            "Value": "[\"M30辊道解码.晶编\",\"M30辊道解码.解码请求\"]",
+            "IsEnabled": true
+          }
+        ],
+        "Components": [
+          {
+            "Component": "Message",
+            "Name": "消息组件",
+            "Reference": "MessageComponent",
+            "IsEnabled": true,
+            "ComponentSettings": [
+              {
+                "Key": "Url",
+                "Name": "通信地址",
+                "Value": "http://192.168.60.136:8092/WorkUnit",
+                "IsEnabled": true
+              }
+            ]
+          },
+          {
+            "Component": "PLC",
+            "Name": "PLC组件",
+            "Reference": "KepwareComponent",
+            "IsEnabled": true
+          },
+          {
+            "Component": "DB",
+            "Name": "数据库组件",
+            "Reference": "DbComponent",
+            "IsEnabled": true
+          }
+        ]
+      }
+    ],
+    "Components": [
+      {
+        "Component": "PLC",
+        "Name": "PLC组件",
+        "Reference": "KepwareComponent",
+        "IsEnabled": true,
+        "ComponentSettings": [
+          {
+            "Key": "Url",
+            "Name": "PLC Url",
+            "Value": "opc.tcp://127.0.0.1:49320",
+            "IsEnabled": true
+          },
+          {
+            "Key": "Terminal",
+            "Name": "设备",
+            "Value": "{Terminal: \"圆棒库\",DBBlock:[{DB:1,Node:\"ns=2;s=圆棒库.192_168_2_2\"}]}",
+            "IsEnabled": true
+          }
+        ]
+      },
+      {
+        "Component": "DB",
+        "Name": "数据库组件",
+        "Reference": "DbComponent",
+        "IsEnabled": true,
+        "ComponentSettings": [
+          {
+            "Key": "ConnectionString",
+            "Name": "连接字符串",
+            "Value": "server=192.168.0.151;user id=root;password=root;database=linton;charset=utf8;sslMode=None;pooling=true;minpoolsize=1;maxpoolsize=1024;ConnectionLifetime=30;DefaultCommandTimeout=600;",
+            "IsEnabled": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": 2,
+    "Name": "粘胶库",
+    "Area": "A区",
+    "IP": "192.168.60.136",
+    "Port": 7001,
+    "Directory": "Demo2",
+    "Assembly": [
+      "PlcPoint",
+      "Library.Linton.DaLian",
+      "S7Helper"
+    ],
+    "WorkUnits": [
+      {
+        "WorkUnit": "TestWorkUnit2",
+        "Name": "作业单元2",
+        "Reference": "TestWorkUnit2",
+        "IsEnabled": true,
+        "WorkUnitSettings": [
+          {
+            "Key": "Item1",
+            "Name": "项目1",
+            "Value": "1;2",
+            "IsEnabled": true
+          }
+        ],
+        "Components": [
+          {
+            "Component": "PLC",
+            "Name": "PLC组件",
+            "Reference": "PlcComponent",
+            "IsEnabled": true
+          },
+          {
+            "Component": "DB",
+            "Name": "数据库组件",
+            "Reference": "ServiceComponent",
+            "IsEnabled": true
+          },
+          {
+            "Component": "Sqlite",
+            "Name": "数据库组件",
+            "Reference": "DbComponent",
+            "IsEnabled": true,
+            "ComponentSettings": [
+              {
+                "Key": "ConnectionString",
+                "Name": "连接字符串",
+                "Value": "DataSource=C:\\Users\\Admin\\Desktop\\sqlite\\demo.db",
+                "IsEnabled": true
+              },
+              {
+                "Key": "Type",
+                "Name": "类型",
+                "Value": "Sqlite",
+                "IsEnabled": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "Components": [
+      {
+        "Component": "PLC",
+        "Name": "PLC组件",
+        "Reference": "PlcComponent",
+        "IsEnabled": true,
+        "ComponentSettings": [
+          {
+            "Key": "Url",
+            "Name": "PLC Url",
+            "Value": "http://192.168.60.136:8091",
+            "IsEnabled": true
+          },
+          {
+            "Key": "Terminal",
+            "Name": "设备",
+            "Value": "{Terminal: \"PLC\",Ip:\"192.168.0.160\",DBBlock:[{DB:10,Type:\"DB10\"}]}",
+            "IsEnabled": true
+          }
+        ]
+      },
+      {
+        "Component": "DB",
+        "Name": "数据库组件",
+        "Reference": "ServiceComponent",
+        "IsEnabled": true,
+        "ComponentSettings": [
+          {
+            "Key": "Url",
+            "Name": "通信地址",
+            "Value": "http://192.168.60.136:8093",
+            "IsEnabled": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": 4,
+    "Name": "圆棒库",
+    "Area": "A区",
+    "IP": "127.0.0.1",
+    "Port": 8092,
+    "Directory": "Demo4",
+    "Assembly": [
+      "PlcPoint",
+      "Library.Linton.DaLian"
+    ],
+    "WorkUnits": [
+      {
+        "WorkUnit": "TestWorkUnit4",
+        "Name": "单元4",
+        "Reference": "TestWorkUnit4",
+        "IsEnabled": true,
+        "Components": [
+          {
+            "Component": "PLC",
+            "Name": "PLC组件",
+            "Reference": "KepwareComponent",
+            "IsEnabled": true
+          }
+        ]
+      }
+    ],
+    "Components": [
+      {
+        "Component": "PLC",
+        "Name": "PLC组件",
+        "Reference": "KepwareComponent",
+        "IsEnabled": true,
+        "ComponentSettings": [
+          {
+            "Key": "Url",
+            "Name": "PLC Url",
+            "Value": "opc.tcp://127.0.0.1:49320/Kepware.KEPServerEX.V6",
+            "IsEnabled": true
+          },
+          {
+            "Key": "Terminal",
+            "Name": "设备",
+            //"Value": "{Terminal: \"圆棒库\",DBBlock:[{DB:1,Node:\"ns=2;s=圆棒库.192_168_2_2.|圆棒库.192_168_2_2.M30辊道解码|圆棒库.192_168_2_2.M55辊道解码\"}]}",
+            //"Value": "{Terminal: \"圆棒库\",DBBlock:[{DB:1,Name:\"M30\",Node:\"ns=2;s=圆棒库.192_168_2_2.M30辊道解码\"},{DB:2,Name:\"M55\",Node:\"ns=2;s=圆棒库.192_168_2_2.M55辊道解码\"}]}",
+            "Value": "{Terminal: \"圆棒库\",DBBlock:[{DB:1,Type:\"RollerDecode\",Name:\"M30\",Node:\"ns=2;s=圆棒库.192_168_2_2.M30辊道解码\"},{DB:2,Type:\"RollerDecode\",Name:\"M55\",Node:\"ns=2;s=圆棒库.192_168_2_2.M55辊道解码\"}]}",
+            "IsEnabled": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": 5,
+    "Name": "圆棒库",
+    "Area": "A区",
+    "IP": "127.0.0.1",
+    "Port": 8092,
+    "Directory": "RoundRod",
+    "Assembly": [
+      "Library.Linton.DaLian"
+    ],
+    "WorkUnits": [
+      {
+        "WorkUnit": "Heartbeat",
+        "Name": "心跳",
+        "Reference": "HeartbeatWorkUnit",
+        "IsEnabled": true,
+        "Components": [
+          {
+            "Component": "PLC",
+            "Name": "PLC组件",
+            "Reference": "KepwareComponent",
+            "IsEnabled": true
+          }
+        ]
+      },
+      {
+        "WorkUnit": "Center",
+        "Name": "大脑",
+        "Reference": "RoundRodCenterWorkUnit",
+        "IsEnabled": true,
+        "Components": [
+          {
+            "Component": "PLC",
+            "Name": "PLC组件",
+            "Reference": "KepwareComponent",
+            "IsEnabled": true
+          },
+          {
+            "Component": "Timer",
+            "Name": "时钟组件",
+            "Reference": "TimerComponent",
+            "IsEnabled": true
+          }
+        ],
+        "WorkUnitSettings": [
+          {
+            "Key": "TestCode",
+            "Name": "监视",
+            "Value": "[\"N060817G101A10\",\"N080780G121B10\",\"P060817M101A10\",\"N060817G101A20\",\"N0608172101A10\",\"N060817G100A30\",\"N0608172101AW0\"]",
+            "IsEnabled": true
+          },
+          {
+            "Key": "MonitTag",
+            "Name": "监视",
+            "Value": "[\"M30辊道解码.解码完成\",\"M55辊道解码.解码完成\"]",
+            "IsEnabled": true
+          }
+        ]
+      },
+      {
+        "WorkUnit": "M30",
+        "Name": "M30辊道",
+        "Reference": "RoundRodRollerLoadWorkUnit",
+        "IsEnabled": true,
+        "Components": [
+          {
+            "Component": "PLC",
+            "Name": "PLC组件",
+            "Reference": "KepwareComponent",
+            "IsEnabled": true
+          }
+        ],
+        "WorkUnitSettings": [
+          {
+            "Key": "DecodeUrl",
+            "Name": "解码请求地址",
+            "Value": "http://192.168.0.110:8090",
+            "IsEnabled": true
+          },
+          {
+            "Key": "GroupTag",
+            "Name": "标签组",
+            "Value": "M30辊道解码",
+            "IsEnabled": true
+          },
+          {
+            "Key": "MonitTag",
+            "Name": "监视",
+            "Value": "[\"M30辊道解码.晶编\",\"M30辊道解码.解码请求\"]",
+            "IsEnabled": true
+          }
+        ]
+      },
+      {
+        "WorkUnit": "M30Cache",
+        "Name": "入库位1",
+        "Reference": "RoundRodCacheWorkUnit",
+        "IsEnabled": true,
+        "Components": [
+          {
+            "Component": "PLC",
+            "Name": "PLC组件",
+            "Reference": "KepwareComponent",
+            "IsEnabled": true
+          },
+          {
+            "Component": "DB",
+            "Name": "数据库组件",
+            "Reference": "DbComponent",
+            "IsEnabled": true
+          },
+          {
+            "Component": "AGV",
+            "Name": "AGV组件",
+            "Reference": "AGVComponent",
+            "IsEnabled": true
+          }
+        ],
+        "WorkUnitSettings": [
+          {
+            "Key": "DecodeUrl",
+            "Name": "解码请求地址",
+            "Value": "http://192.168.0.110:8090",
+            "IsEnabled": true
+          },
+          {
+            "Key": "GroupTag",
+            "Name": "标签组",
+            "Value": "M30辊道解码",
+            "IsEnabled": true
+          },
+          {
+            "Key": "MonitTag",
+            "Name": "监视",
+            "Value": "[\"M30辊道解码.晶编\",\"M30辊道解码.解码请求\"]",
+            "IsEnabled": true
+          }
+        ]
+      },
+      {
+        "WorkUnit": "M55",
+        "Name": "M55辊道",
+        "Reference": "RoundRodRollerLoadWorkUnit",
+        "IsEnabled": true,
+        "Components": [
+          {
+            "Component": "PLC",
+            "Name": "PLC组件",
+            "Reference": "KepwareComponent",
+            "IsEnabled": true
+          }
+        ],
+        "WorkUnitSettings": [
+          {
+            "Key": "DecodeUrl",
+            "Name": "解码请求地址",
+            "Value": "http://192.168.0.110:8090",
+            "IsEnabled": true
+          },
+          {
+            "Key": "GroupTag",
+            "Name": "标签组",
+            "Value": "M55辊道解码",
+            "IsEnabled": true
+          },
+          {
+            "Key": "MonitTag",
+            "Name": "监视",
+            "Value": "[\"M55辊道解码.晶编\",\"M55辊道解码.解码请求\"]",
+            "IsEnabled": true
+          }
+        ]
+      },
+      {
+        "WorkUnit": "M55Cache",
+        "Name": "入库位2",
+        "Reference": "RoundRodCacheWorkUnit",
+        "IsEnabled": true,
+        "Components": [
+          {
+            "Component": "PLC",
+            "Name": "PLC组件",
+            "Reference": "KepwareComponent",
+            "IsEnabled": true
+          },
+          {
+            "Component": "DB",
+            "Name": "数据库组件",
+            "Reference": "DbComponent",
+            "IsEnabled": true
+          },
+          {
+            "Component": "AGV",
+            "Name": "AGV组件",
+            "Reference": "AGVComponent",
+            "IsEnabled": true
+          }
+        ],
+        "WorkUnitSettings": [
+          {
+            "Key": "DecodeUrl",
+            "Name": "解码请求地址",
+            "Value": "http://192.168.0.110:8090",
+            "IsEnabled": true
+          },
+          {
+            "Key": "GroupTag",
+            "Name": "标签组",
+            "Value": "M55辊道解码",
+            "IsEnabled": true
+          },
+          {
+            "Key": "MonitTag",
+            "Name": "监视",
+            "Value": "[\"M55辊道解码.晶编\",\"M55辊道解码.解码请求\"]",
+            "IsEnabled": true
+          }
+        ]
+      }
+    ],
+    "Components": [
+      {
+        "Component": "PLC",
+        "Name": "PLC组件",
+        "Reference": "KepwareComponent",
+        "IsEnabled": true,
+        "ComponentSettings": [
+          {
+            "Key": "Url",
+            "Name": "PLC Url",
+            "Value": "opc.tcp://127.0.0.1:49320",
+            "IsEnabled": true
+          },
+          {
+            "Key": "Terminal",
+            "Name": "设备",
+            "Value": "{Terminal: \"圆棒库\",DBBlock:[{DB:1,Node:\"ns=2;s=圆棒库.192_168_2_2\"}]}",
+            "IsEnabled": true
+          }
+        ]
+      },
+      {
+        "Component": "DB",
+        "Name": "数据库组件",
+        "Reference": "DbComponent",
+        "IsEnabled": true,
+        "ComponentSettings": [
+          {
+            "Key": "ConnectionString",
+            "Name": "连接字符串",
+            "Value": "DataSource=C:\\Users\\Admin\\Desktop\\sqlite\\demo.db",
+            "IsEnabled": true
+          },
+          {
+            "Key": "Type",
+            "Name": "类型",
+            "Value": "Sqlite",
+            "IsEnabled": true
+          }
+        ]
+      },
+      {
+        "Component": "AGV",
+        "Name": "AGV",
+        "Reference": "AGVComponent",
+        "IsEnabled": true,
+        "ComponentSettings": [
+          {
+            "Key": "Url",
+            "Name": "Url",
+            "Value": "http://192.168.0.110:8094",
+            "IsEnabled": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": 6,
+    "Name": "圆棒库",
+    "Description": null,
+    "Area": "A区",
+    "Category": null,
+    "IP": "192.168.60.136",
+    "Port": 8091,
+    "Directory": "RoundRod",
+    "Reference": null,
+    "Assembly": [
+      "PlcPoint",
+      "Library.Linton.DaLian"
+    ],
+    "WorkUnits": [
+      {
+        "WorkUnit": "Center",
+        "Name": "大脑",
+        "Reference": "RoundRodCenterWorkUnit",
+        "IsEnabled": true,
+        "Components": [
+          {
+            "Component": "PLC",
+            "Name": "PLC组件",
+            "Reference": "KepwareComponent",
+            "IsEnabled": true
+          }
+        ],
+        "WorkUnitSettings": [
+          {
+            "Key": "TestCode",
+            "Name": "监视",
+            "Value": "[\"N060817G101A10\",\"N080780G121B10\",\"P060817M101A10\",\"N060817G101A20\",\"N0608172101A10\",\"N060817G100A30\",\"N0608172101AW0\"]",
+            "IsEnabled": true
+          },
+          {
+            "Key": "MonitTag",
+            "Name": "监视",
+            "Value": "[\"解码完成\"]",
+            "IsEnabled": true
+          }
+        ]
+      },
+      {
+        "WorkUnit": "M30",
+        "Name": "M30辊道",
+        "Reference": "RoundRodRollerLoadWorkUnit",
+        "IsEnabled": true,
+        "Components": [
+          {
+            "Component": "PLC",
+            "Name": "PLC组件",
+            "Reference": "KepwareComponent",
+            "IsEnabled": true
+          }
+        ],
+        "WorkUnitSettings": [
+          {
+            "Key": "MonitTag",
+            "Name": "监视",
+            "Value": "[\"1:晶编\",\"1:解码请求\"]",
+            "IsEnabled": true
+          }
+        ]
+      },
+      {
+        "WorkUnit": "M30Cache",
+        "Name": "入库位1",
+        "Reference": "RoundRodCacheWorkUnit",
+        "IsEnabled": true,
+        "Components": [
+          {
+            "Component": "PLC",
+            "Name": "PLC组件",
+            "Reference": "KepwareComponent",
+            "IsEnabled": true
+          },
+          {
+            "Component": "DB",
+            "Name": "DB组件",
+            "Reference": "DbComponent",
+            "IsEnabled": true
+          }
+        ],
+        "WorkUnitSettings": [
+          {
+            "Key": "MonitTag",
+            "Name": "监视",
+            "Value": "[\"1:晶编\",\"1:解码请求\"]",
+            "IsEnabled": true
+          }
+        ]
+      },
+      {
+        "WorkUnit": "M55",
+        "Name": "M55辊道",
+        "Reference": "RoundRodRollerLoadWorkUnit",
+        "IsEnabled": true,
+        "Components": [
+          {
+            "Component": "PLC",
+            "Name": "PLC组件",
+            "Reference": "PlcComponent",
+            "IsEnabled": true
+          }
+        ],
+        "WorkUnitSettings": [
+          {
+            "Key": "MonitTag",
+            "Name": "监视",
+            "Value": "[\"2:晶编\",\"2:解码请求\"]",
+            "IsEnabled": true
+          }
+        ]
+      },
+      {
+        "WorkUnit": "M55Cache",
+        "Name": "入库位2",
+        "Reference": "RoundRodCacheWorkUnit",
+        "IsEnabled": true,
+        "Components": [
+          {
+            "Component": "PLC",
+            "Name": "PLC组件",
+            "Reference": "PlcComponent",
+            "IsEnabled": true
+          },
+          {
+            "Component": "DB",
+            "Name": "DB组件",
+            "Reference": "DbComponent",
+            "IsEnabled": true
+          }
+        ],
+        "WorkUnitSettings": [
+          {
+            "Key": "MonitTag",
+            "Name": "监视",
+            "Value": "[\"1:晶编\",\"1:解码请求\"]",
+            "IsEnabled": true
+          }
+        ]
+      }
+    ],
+    "Components": [
+      {
+        "Component": "PLC",
+        "Name": "PLC组件",
+        "Reference": "PlcComponent",
+        "IsEnabled": true,
+        "ComponentSettings": [
+          {
+            "Key": "Url",
+            "Name": "PLC Url",
+            "Value": "http://192.168.60.136:8093/plc",
+            "IsEnabled": true
+          },
+          {
+            "Key": "Terminal",
+            "Name": "设备",
+            "Value": "{Terminal: \"圆棒库\",DBBlock:[{DB:1,Type:\"RollerDecode\"},{DB:2,Type:\"RollerDecode\"}]}",
+            "IsEnabled": true
+          }
+        ]
+      },
+      {
+        "Component": "DB",
+        "Name": "DB组件",
+        "Reference": "DbComponent",
+        "IsEnabled": true,
+        "ComponentSettings": [
+          {
+            "Key": "ConnectionString",
+            "Name": "连接字符串",
+            "Value": "server=192.168.0.151;user id=root;password=root;database=linton;charset=utf8;sslMode=None;pooling=true;minpoolsize=1;maxpoolsize=1024;ConnectionLifetime=30;DefaultCommandTimeout=600;",
+            "IsEnabled": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": 7,
+    "Name": "激光打码",
+    "Area": "A区",
+    "IP": "127.0.0.1",
+    "Port": 8092,
+    "Directory": "PrinterRoller",
+    "Assembly": [
+      "PlcPoint",
+      "Library.Linton.DaLian"
+    ],
+    "WorkUnits": [
+      {
+        "WorkUnit": "RecutPrinterRollerWorkUnit",
+        "Name": "打码单元",
+        "Reference": "RecutPrinterRollerWorkUnit",
+        "IsEnabled": true,
+        "WorkUnitSettings": [
+          {
+            "Key": "MonitTag",
+            "Name": "监视",
+            "Value": "[\"短棒晶编\",\"晶编查询\",\"打码请求\",\"测量长度上传完成\",\"晶棒测量长度\",\"允许传送数据\"]",
+            "IsEnabled": true
+          },
+          {
+            "Key": "DecodeUrl",
+            "Name": "解码请求地址",
+            "Value": "http://192.168.0.110:8090",
+            "IsEnabled": true
+          },
+          {
+            "Key": "CodeTag",
+            "Name": "晶编标签",
+            "Value": "短棒晶编",
+            "IsEnabled": true
+          },
+          {
+            "Key": "RequestTag",
+            "Name": "解码请求标签",
+            "Value": "晶编查询",
+            "IsEnabled": true
+          },
+          {
+            "Key": "PrintRequestTag",
+            "Name": "打码请求标签",
+            "Value": "打码请求",
+            "IsEnabled": true
+          }
+        ],
+        "Components": [
+          {
+            "Component": "PLC",
+            "Name": "PLC组件",
+            "Reference": "KepwareComponent",
+            "IsEnabled": true
+          },
+          {
+            "Component": "DB",
+            "Name": "DB组件",
+            "IsEnabled": true
+          },
+          {
+            "Component": "Printer",
+            "Name": "激光打码机组件",
+            "Reference": "LaserPrinterComponent",
+            "IsEnabled": true,
+            "ComponentSettings": [
+              {
+                "Key": "Bind",
+                "Name": "绑定地址",
+                "Value": "192.168.0.151:9010",
+                "IsEnabled": true
+              },
+              {
+                "Key": "Connection",
+                "Name": "连接地址",
+                "Value": "192.168.0.151:9011;192.168.0.151:9012",
+                "IsEnabled": true
+              },
+              {
+                "Key": "Type",
+                "Name": "AB面",
+                "Value": "A;B",
+                "IsEnabled": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "Components": [
+      {
+        "Component": "PLC",
+        "Name": "PLC组件",
+        "Reference": "PlcComponent",
+        "IsEnabled": true,
+        "ComponentSettings": [
+          {
+            "Key": "Url",
+            "Name": "PLC Url",
+            "Value": "http://192.168.0.151:8093",
+            "IsEnabled": true
+          },
+          {
+            "Key": "Terminal",
+            "Name": "设备",
+            "Value": "{Terminal:\"PLC\",Ip:\"192.168.0.1\",Port:102,DBBlock:[{DB:2,Type:\"RecutPrinter\"}]}",
+            "IsEnabled": true
+          }
+        ]
+      },
+      {
+        "Component": "DB",
+        "Name": "DB组件",
+        "Reference": "DbComponent",
+        "IsEnabled": true,
+        "ComponentSettings": [
+          {
+            "Key": "ConnectionString",
+            "Name": "连接字符串",
+            "Value": "server=192.168.0.151;user id=root;password=root;database=linton;charset=utf8;sslMode=None;pooling=true;minpoolsize=1;maxpoolsize=1024;ConnectionLifetime=30;DefaultCommandTimeout=600;",
+            "IsEnabled": true
+          }
+        ]
+      }
+    ]
+  }
+]

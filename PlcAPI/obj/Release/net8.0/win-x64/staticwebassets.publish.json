@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "hN7VXNKCqBtr8a5b9xMUUA9AK/fDmo5AiXX1a1Bys3Q=",
+  "Source": "PlcAPI",
+  "BasePath": "_content/PlcAPI",
+  "Mode": "Default",
+  "ManifestType": "Publish",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

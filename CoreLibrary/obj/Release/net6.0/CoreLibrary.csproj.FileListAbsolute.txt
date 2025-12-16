@@ -1,0 +1,17 @@
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\CoreLibrary\bin\Release\net6.0\CoreLibrary.deps.json
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\CoreLibrary\bin\Release\net6.0\CoreLibrary.dll
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\CoreLibrary\bin\Release\net6.0\CoreLibrary.pdb
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\CoreLibrary\bin\Release\net6.0\OpcUaHelper.dll
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\CoreLibrary\bin\Release\net6.0\S7Helper.dll
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\CoreLibrary\bin\Release\net6.0\OpcUaHelper.pdb
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\CoreLibrary\bin\Release\net6.0\S7Helper.pdb
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\CoreLibrary\obj\Release\net6.0\CoreLibrary.csproj.AssemblyReference.cache
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\CoreLibrary\obj\Release\net6.0\CoreLibrary.GeneratedMSBuildEditorConfig.editorconfig
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\CoreLibrary\obj\Release\net6.0\CoreLibrary.AssemblyInfoInputs.cache
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\CoreLibrary\obj\Release\net6.0\CoreLibrary.AssemblyInfo.cs
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\CoreLibrary\obj\Release\net6.0\CoreLibrary.csproj.CoreCompileInputs.cache
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\CoreLibrary\obj\Release\net6.0\CoreLibr.5A1C1E44.Up2Date
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\CoreLibrary\obj\Release\net6.0\CoreLibrary.dll
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\CoreLibrary\obj\Release\net6.0\refint\CoreLibrary.dll
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\CoreLibrary\obj\Release\net6.0\CoreLibrary.pdb
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\CoreLibrary\obj\Release\net6.0\ref\CoreLibrary.dll

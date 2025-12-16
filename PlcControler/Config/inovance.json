@@ -1,0 +1,16 @@
+﻿[
+  {
+    "Terminal": "PLC",
+    "Name": "Inovance设备",
+    "Ip": "192.168.0.88",
+    "Type": "1",
+    "DBBlock": [
+      {"DB":4000,"Mode":"Application.DB4000","Type":"DemoInovance","Name":"DemoInovance"},
+      {"DB":4000,"Mode":"Application.DB4000","Type":"DemoInovance2","Name":"DemoInovance2"},
+      {"DB":4000,"Mode":"Application.DB4000","Type":"DemoInovance.json","Name":"DemoInovance.json"},
+      {"DB":4000,"Mode":"#Application","Type":"DemoInovance","Name":"DemoInovanceM"},
+      {"DB":4000,"Mode":"#Application","Type":"DemoInovance2","Name":"DemoInovanceM2"},
+      {"DB":4000,"Mode":"#Application","Type":"DemoInovance.json","Name":"DemoInovanceM.json"}
+    ]
+  }
+]

@@ -1,0 +1,12 @@
+[
+  {
+    "Terminal": "PLC",
+    "Name": "PLC设备",
+    "Ip": "192.168.0.1",
+    "Port": 102,
+    "DBBlock": [
+      {"DB":1,"Type":"RoundRod","Name":"圆棒库"},      
+      {"DB":2,"Type":"RecutPrinter","Name":"反切打码"}
+    ]
+  }
+]

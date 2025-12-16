@@ -1,0 +1,8 @@
+is_global = true
+build_property.RootNamespace = PLCConnecter
+build_property.ProjectDir = D:\works\双良\servicecenternew\03.开发\ServiceCenter\PLCConnecter\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.CsWinRTUseWindowsUIXamlProjections = false
+build_property.EffectiveAnalysisLevelStyle = 
+build_property.EnableCodeStyleSeverity = 

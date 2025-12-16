@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "pGpMV/u8G88=",
+  "success": true,
+  "projectFilePath": "D:\\works\\双良\\servicecenternew\\03.开发\\ServiceCenter\\ScreenCaptureHelper\\RemoteDesktopHelper.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Administrator\\.nuget\\packages\\microsoft.io.recyclablememorystream\\3.0.1\\microsoft.io.recyclablememorystream.3.0.1.nupkg.sha512",
+    "C:\\Users\\Administrator\\.nuget\\packages\\microsoft.win32.systemevents\\8.0.0\\microsoft.win32.systemevents.8.0.0.nupkg.sha512",
+    "C:\\Users\\Administrator\\.nuget\\packages\\system.drawing.common\\8.0.15\\system.drawing.common.8.0.15.nupkg.sha512"
+  ],
+  "logs": []
+}

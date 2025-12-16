@@ -1,0 +1,8 @@
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\PlcAPI\obj\Release\net8.0\win-x64\PubTmp\Out\Config\log4net.config
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\PlcAPI\obj\Release\net8.0\win-x64\PubTmp\Out\appsettings.json
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\PlcAPI\obj\Release\net8.0\win-x64\PubTmp\Out\PlcAPI.pdb
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\PlcAPI\obj\Release\net8.0\win-x64\PubTmp\Out\MelsecHelper.pdb
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\PlcAPI\obj\Release\net8.0\win-x64\PubTmp\Out\OmronHelper.pdb
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\PlcAPI\obj\Release\net8.0\win-x64\PubTmp\Out\S7Helper.pdb
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\PlcAPI\obj\Release\net8.0\win-x64\PubTmp\Out\PLCConnecter.pdb
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\PlcAPI\obj\Release\net8.0\win-x64\PubTmp\Out\PlcAPI.exe

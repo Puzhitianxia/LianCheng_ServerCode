@@ -1,0 +1,12 @@
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\MQHelper\bin\Debug\net6.0\MQHelper.deps.json
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\MQHelper\bin\Debug\net6.0\MQHelper.dll
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\MQHelper\bin\Debug\net6.0\MQHelper.pdb
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\MQHelper\obj\Debug\net6.0\MQHelper.csproj.AssemblyReference.cache
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\MQHelper\obj\Debug\net6.0\MQHelper.GeneratedMSBuildEditorConfig.editorconfig
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\MQHelper\obj\Debug\net6.0\MQHelper.AssemblyInfoInputs.cache
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\MQHelper\obj\Debug\net6.0\MQHelper.AssemblyInfo.cs
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\MQHelper\obj\Debug\net6.0\MQHelper.csproj.CoreCompileInputs.cache
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\MQHelper\obj\Debug\net6.0\MQHelper.dll
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\MQHelper\obj\Debug\net6.0\refint\MQHelper.dll
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\MQHelper\obj\Debug\net6.0\MQHelper.pdb
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\MQHelper\obj\Debug\net6.0\ref\MQHelper.dll

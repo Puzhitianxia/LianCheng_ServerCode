@@ -1,0 +1,12 @@
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\ScreenCaptureHelper\bin\Release\net8.0\RemoteDesktopHelper.deps.json
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\ScreenCaptureHelper\bin\Release\net8.0\RemoteDesktopHelper.dll
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\ScreenCaptureHelper\bin\Release\net8.0\RemoteDesktopHelper.pdb
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\ScreenCaptureHelper\obj\Release\net8.0\RemoteDesktopHelper.csproj.AssemblyReference.cache
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\ScreenCaptureHelper\obj\Release\net8.0\RemoteDesktopHelper.GeneratedMSBuildEditorConfig.editorconfig
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\ScreenCaptureHelper\obj\Release\net8.0\RemoteDesktopHelper.AssemblyInfoInputs.cache
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\ScreenCaptureHelper\obj\Release\net8.0\RemoteDesktopHelper.AssemblyInfo.cs
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\ScreenCaptureHelper\obj\Release\net8.0\RemoteDesktopHelper.csproj.CoreCompileInputs.cache
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\ScreenCaptureHelper\obj\Release\net8.0\RemoteDesktopHelper.dll
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\ScreenCaptureHelper\obj\Release\net8.0\refint\RemoteDesktopHelper.dll
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\ScreenCaptureHelper\obj\Release\net8.0\RemoteDesktopHelper.pdb
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\ScreenCaptureHelper\obj\Release\net8.0\ref\RemoteDesktopHelper.dll

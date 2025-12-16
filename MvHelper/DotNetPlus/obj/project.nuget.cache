@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "hWipF569x74=",
+  "success": true,
+  "projectFilePath": "E:\\zjp\\代码\\服务代码\\ServiceCenter\\MvHelper\\DotNetPlus\\MvHelperPlus.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Administrator\\.nuget\\packages\\microsoft.win32.systemevents\\8.0.0\\microsoft.win32.systemevents.8.0.0.nupkg.sha512",
+    "C:\\Users\\Administrator\\.nuget\\packages\\sharpavi\\3.0.1\\sharpavi.3.0.1.nupkg.sha512",
+    "C:\\Users\\Administrator\\.nuget\\packages\\system.drawing.common\\8.0.19\\system.drawing.common.8.0.19.nupkg.sha512"
+  ],
+  "logs": []
+}

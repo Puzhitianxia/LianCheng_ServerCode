@@ -1,0 +1,10 @@
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\PLCConnecter\bin\Release\netstandard2.1\PLCConnecter.deps.json
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\PLCConnecter\bin\Release\netstandard2.1\PLCConnecter.dll
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\PLCConnecter\bin\Release\netstandard2.1\PLCConnecter.pdb
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\PLCConnecter\obj\Release\netstandard2.1\PLCConnecter.csproj.AssemblyReference.cache
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\PLCConnecter\obj\Release\netstandard2.1\PLCConnecter.GeneratedMSBuildEditorConfig.editorconfig
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\PLCConnecter\obj\Release\netstandard2.1\PLCConnecter.AssemblyInfoInputs.cache
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\PLCConnecter\obj\Release\netstandard2.1\PLCConnecter.AssemblyInfo.cs
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\PLCConnecter\obj\Release\netstandard2.1\PLCConnecter.csproj.CoreCompileInputs.cache
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\PLCConnecter\obj\Release\netstandard2.1\PLCConnecter.dll
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\PLCConnecter\obj\Release\netstandard2.1\PLCConnecter.pdb

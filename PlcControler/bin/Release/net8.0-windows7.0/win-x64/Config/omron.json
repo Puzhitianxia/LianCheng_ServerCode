@@ -1,0 +1,13 @@
+[
+  {
+    "Terminal": "PLC4",
+    "Name": "Omron设备4",
+    "Ip": "192.168.0.11",
+    "Port": 44818,
+    "DBBlock": [
+      {"DB":1,"Type":"DemoOmron","Name":"DemoOmron"},
+      {"DB":2,"Type":"DemoOmron2","Name":"DemoOmron2"},
+      {"DB":3,"Type":"DemoOmron.json","Name":"DemoOmron.json"}
+    ]
+  }
+]

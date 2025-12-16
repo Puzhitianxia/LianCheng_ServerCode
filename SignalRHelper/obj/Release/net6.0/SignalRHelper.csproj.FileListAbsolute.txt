@@ -1,0 +1,12 @@
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\SignalRHelper\bin\Release\net6.0\SignalRHelper.deps.json
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\SignalRHelper\bin\Release\net6.0\SignalRHelper.dll
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\SignalRHelper\bin\Release\net6.0\SignalRHelper.pdb
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\SignalRHelper\obj\Release\net6.0\SignalRHelper.csproj.AssemblyReference.cache
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\SignalRHelper\obj\Release\net6.0\SignalRHelper.GeneratedMSBuildEditorConfig.editorconfig
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\SignalRHelper\obj\Release\net6.0\SignalRHelper.AssemblyInfoInputs.cache
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\SignalRHelper\obj\Release\net6.0\SignalRHelper.AssemblyInfo.cs
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\SignalRHelper\obj\Release\net6.0\SignalRHelper.csproj.CoreCompileInputs.cache
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\SignalRHelper\obj\Release\net6.0\SignalRHelper.dll
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\SignalRHelper\obj\Release\net6.0\refint\SignalRHelper.dll
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\SignalRHelper\obj\Release\net6.0\SignalRHelper.pdb
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\SignalRHelper\obj\Release\net6.0\ref\SignalRHelper.dll

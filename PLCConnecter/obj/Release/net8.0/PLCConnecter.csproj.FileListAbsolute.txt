@@ -1,0 +1,12 @@
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\PLCConnecter\bin\Release\net8.0\PLCConnecter.deps.json
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\PLCConnecter\bin\Release\net8.0\PLCConnecter.dll
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\PLCConnecter\bin\Release\net8.0\PLCConnecter.pdb
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\PLCConnecter\obj\Release\net8.0\PLCConnecter.csproj.AssemblyReference.cache
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\PLCConnecter\obj\Release\net8.0\PLCConnecter.GeneratedMSBuildEditorConfig.editorconfig
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\PLCConnecter\obj\Release\net8.0\PLCConnecter.AssemblyInfoInputs.cache
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\PLCConnecter\obj\Release\net8.0\PLCConnecter.AssemblyInfo.cs
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\PLCConnecter\obj\Release\net8.0\PLCConnecter.csproj.CoreCompileInputs.cache
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\PLCConnecter\obj\Release\net8.0\PLCConnecter.dll
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\PLCConnecter\obj\Release\net8.0\refint\PLCConnecter.dll
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\PLCConnecter\obj\Release\net8.0\PLCConnecter.pdb
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\PLCConnecter\obj\Release\net8.0\ref\PLCConnecter.dll

@@ -1,0 +1,3 @@
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\RemoteDesktopAgent\bin\Release\net8.0\publish\win-x64\RemoteDesktopAgent.pdb
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\RemoteDesktopAgent\bin\Release\net8.0\publish\win-x64\RemoteDesktopHelper.pdb
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\RemoteDesktopAgent\bin\Release\net8.0\publish\win-x64\RemoteDesktopAgent.exe

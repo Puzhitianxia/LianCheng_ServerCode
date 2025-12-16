@@ -1,0 +1,15 @@
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\MelsecHelper\bin\Release\net8.0\MelsecHelper.deps.json
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\MelsecHelper\bin\Release\net8.0\MelsecHelper.dll
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\MelsecHelper\bin\Release\net8.0\MelsecHelper.pdb
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\MelsecHelper\bin\Release\net8.0\PLCConnecter.dll
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\MelsecHelper\bin\Release\net8.0\PLCConnecter.pdb
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\MelsecHelper\obj\Release\net8.0\MelsecHelper.csproj.AssemblyReference.cache
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\MelsecHelper\obj\Release\net8.0\MelsecHelper.GeneratedMSBuildEditorConfig.editorconfig
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\MelsecHelper\obj\Release\net8.0\MelsecHelper.AssemblyInfoInputs.cache
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\MelsecHelper\obj\Release\net8.0\MelsecHelper.AssemblyInfo.cs
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\MelsecHelper\obj\Release\net8.0\MelsecHelper.csproj.CoreCompileInputs.cache
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\MelsecHelper\obj\Release\net8.0\MelsecHe.EB658A5C.Up2Date
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\MelsecHelper\obj\Release\net8.0\MelsecHelper.dll
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\MelsecHelper\obj\Release\net8.0\refint\MelsecHelper.dll
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\MelsecHelper\obj\Release\net8.0\MelsecHelper.pdb
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\MelsecHelper\obj\Release\net8.0\ref\MelsecHelper.dll

@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\ConsoleCenter.props" />
+</Project>

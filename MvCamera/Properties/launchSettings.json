@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "HikVisionCamera": {
+      "commandName": "Project",
+      "commandLineArgs": "-v"
+    }
+  }
+}

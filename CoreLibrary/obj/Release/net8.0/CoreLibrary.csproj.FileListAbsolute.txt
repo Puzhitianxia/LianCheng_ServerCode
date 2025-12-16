@@ -1,0 +1,5 @@
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\CoreLibrary\obj\Release\net8.0\CoreLibrary.csproj.AssemblyReference.cache
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\CoreLibrary\obj\Release\net8.0\CoreLibrary.GeneratedMSBuildEditorConfig.editorconfig
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\CoreLibrary\obj\Release\net8.0\CoreLibrary.AssemblyInfoInputs.cache
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\CoreLibrary\obj\Release\net8.0\CoreLibrary.AssemblyInfo.cs
+D:\works\双良\servicecenternew\03.开发\ServiceCenter\CoreLibrary\obj\Release\net8.0\CoreLibrary.csproj.CoreCompileInputs.cache
