@@ -1,4 +1,4 @@
-namespace CoreLibrary.Interface
+﻿namespace CoreLibrary.Interface
 {
     /// <summary>
     /// 组件

@@ -1,4 +1,4 @@
-namespace CoreLibrary.Interface
+﻿namespace CoreLibrary.Interface
 {
     /// <summary>
     /// 作业单元配置

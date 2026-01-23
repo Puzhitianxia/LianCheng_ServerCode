@@ -1,4 +1,4 @@
-using CoreLibrary.Class;
+﻿using CoreLibrary.Class;
 using CoreLibrary.Interface;
 using log4net;
 using SqlSugar;

@@ -1,4 +1,4 @@
-namespace CoreLibrary.Interface
+﻿namespace CoreLibrary.Interface
 {
     /// <summary>
     /// 点位监视接口

@@ -1,4 +1,4 @@
-namespace CoreLibrary.Interface
+﻿namespace CoreLibrary.Interface
 {
     /// <summary>
     /// PLC值变更事件接口
